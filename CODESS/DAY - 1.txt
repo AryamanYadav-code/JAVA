@@ -1,0 +1,248 @@
+/*class core{
+    static public void main(String...strings){
+        System.out.println("Hello World");
+    }
+}*/
+
+/*class core{
+    static public void main(String...strings){
+        System.out.println(20);
+        System.out.println(20+30);
+        //string+integer=string the + becomes concatenation operator
+        //data type priority of string is higher than integer so the value becomes string after 20+10
+        System.out.println(20+10+"value is: "+20+10);
+        //to get the value of 20+10 we need to put it in brackets
+        System.out.println(10+20+"value is: "+(20+10));
+
+    }
+}*/
+
+/*class core{
+    public static void main(String...strings){
+        int [] num = {10,20,30,40,50};
+        //from for each loop only forward traversal is possible
+        for (int i : num){
+            System.out.println(i);
+        }
+    }
+}*/
+
+/*class core{
+    
+    public static void main(String[] args){
+        int largest=0;
+        int [] num = {10,20,30,40,50};
+        for (int i : num){
+            if (i>largest){
+                largest=i;
+            }
+        }
+        System.out.println("Largest number is: "+largest);
+    }
+}
+*/
+
+/*class core{
+    
+    public static void main(String[] args){
+        int largest=0;
+        int [] num = {-1,-9,0,-5,2};
+        for (int i : num){
+            if (i>largest){
+                largest=i;
+            }
+        }
+        System.out.println("Largest number is: "+largest);
+    }
+}*/
+
+
+/*class core{
+    
+    public static void main(String[] args){
+        int smallest=0;
+        int [] num = {-1,-9,0,-5,2};
+        for (int i : num){
+            if (i<smallest){
+                smallest=i;
+            }
+        }
+        System.out.println("Smallest number is: "+smallest);
+    }
+}*/
+
+
+/*class core{
+    
+    public static void main(String[] args){
+        int even_count=0;
+        int odd_count=0;
+        int [] num = {-1,-9,0,-5,2};
+
+        for (int i : num){
+            if (i%2==0){
+                even_count++;
+            }
+            else{
+                odd_count++;
+            }
+        }
+        System.out.println("Even numbers are: "+even_count);
+        System.out.println("Odd numbers are: "+odd_count);
+    }
+}
+*/
+
+/*class core{
+    public static void main (String[] args){
+
+        int arr[]= {2,5,3,8,6,9};
+
+        int[] arr1= new int[arr.length];
+
+        for (int i=0;i<arr.length;i++){
+            arr1[i]=arr[i]*arr[i];
+        }
+
+        for(int j : arr1){
+            System.out.print(j+" ");
+        }
+    }
+}*/
+
+/*import java.util.Scanner;
+class core{
+    public static void main (String[] args){
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter the size of array: ");
+        int n=sc.nextInt();
+        int []arr=new int[n];
+
+        for(int i=0;i<n;i++){
+            System.out.print("Enter the element at index "+i+": ");
+            arr[i]=sc.nextInt();
+        }
+        System.out.println("Elements in the array are: ");
+        for(int j : arr){
+            System.out.print(j+" ");
+        }
+        sc.close();
+    }
+}*/
+
+//reference copy of array
+/*import java.util.Arrays;
+class core {
+
+    public static void main(String[]args){
+        int [] a= {10,20,30} ;
+        int [] b = a;
+        a[0]=100;
+        System.out.println(Arrays.toString(a));
+        System.out.println(Arrays.toString(b));
+    
+    }
+}*/
+
+/*import java.util.Arrays;
+class core {
+
+    public static void main(String[]args){
+
+        int[][] a = {{10,20,30}, {40,50,60}};
+
+        int [][] b = a.clone();
+        a[0][0]=100;
+        System.out.println(Arrays.deepToString(a));
+        System.out.println(Arrays.deepToString(b));
+    }}// internal arrray are interlinked so the changes in a will reflect in b as well. although the reference of a and b are different but the internal array is same so the changes in a will reflect in b as well.
+
+
+*/
+/*import java.util.Scanner;
+class core{
+    public static void main(String[]args){
+
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter the size of array: ");
+        int n=sc.nextInt();
+        int []arr=new int[n];
+
+        for(int i=0;i<n;i++){
+            System.out.print("Enter the element at index "+i+": ");
+            arr[i]=sc.nextInt();
+        }
+        
+        int sum = 0;
+        int avg = 0;
+        for(int j : arr){
+            sum += j;
+        }
+        avg = sum/n;
+        System.out.println("Sum of elements in the array is: "+sum);
+        System.out.println("Average of elements in the array is: "+avg);
+        sc.close();
+    }
+}*/
+
+// to check positive and negative numbers and 0 in an array
+/*import java.util.Scanner;
+class core{
+    public static void main(String[]args){      
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter the size of array: ");
+        int n=sc.nextInt();
+        int []arr=new int[n];
+
+        for(int i=0;i<n;i++){
+            System.out.print("Enter the element at index "+i+": ");
+            arr[i]=sc.nextInt();
+        }
+        
+        int positive_count = 0;
+        int negative_count = 0;
+        int zero_count = 0;
+
+        for(int j : arr){
+            if(j>0){
+                positive_count++;
+            }
+            else if(j<0){
+                negative_count++;
+            }
+            else{
+                zero_count++;
+            }
+        }
+
+        System.out.println("Positive numbers in the array are: "+positive_count);
+        System.out.println("Negative numbers in the array are: "+negative_count);
+        System.out.println("Zeroes in the array are: "+zero_count);
+        sc.close();
+    }
+}*/
+
+//product of all elements in an array
+/*import java.util.Scanner;
+class core{
+    public static void main(String[]args){ 
+        
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter the size of array: ");
+        int n=sc.nextInt();
+        int []arr=new int[n];
+
+        for(int i=0;i<n;i++){
+            System.out.print("Enter the element at index "+i+": ");
+            arr[i]=sc.nextInt();
+        }
+        
+        int product = 1;
+
+        for(int j : arr){
+            product *= j;
+        }
+
+        System.out.println("Product of elements in the array is: "+product);
+        sc.close();
+     */

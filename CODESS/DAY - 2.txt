@@ -1,0 +1,295 @@
+/*import java.util.Arrays;
+class core{
+    public static void main(String[]args){
+        int [] arr = {45, 23, 67, 12, 89}; 
+        Arrays.sort(arr);
+        System.out.println("Sorted array: " + Arrays.toString(arr));
+    }
+}  */
+
+    
+   /*  import java.util.Arrays;
+    class core{
+        public static void main(String[]args){
+            int [] arr = {45, 23, 67, 12, 89}; 
+            int index= Arrays.binarySearch(arr, 67);
+            System.out.println("Index of 67 in the array is: " + index);
+        }
+    }*/
+
+    /*    import java.util.Arrays;
+        class core{
+            public static void main(String[]args){
+                int []a = new int[4];
+                Arrays.fill(a, 7);
+                System.out.println("Array after filling with 7: " + Arrays.toString(a));
+            }
+        }
+*/
+
+ /*import java.util.Arrays;
+        class core{
+            public static void main(String[]args){
+                int []a = {10, 20, 30, 40,50};
+                Arrays.fill(a,1,4,0);
+                System.out.println("Array after : " + Arrays.toString(a));
+            }
+        }
+
+*/
+
+
+      /*  import java.util.Arrays;
+        class core{
+            public static void main(String[]args){
+                int []a = {68, 23, 45, 12, 89};
+                Arrays.setAll(a,i->(i+1)*10);
+                System.out.println("Array after setting all elements: " + Arrays.toString(a));
+            }
+        }
+*/
+
+/*import java.util.Arrays;
+        class core{
+            public static void main(String[]args){
+                int []a = {10,20,30};
+                int []b = Arrays.copyOf(a,5);
+                System.out.println("Array after copying: " + Arrays.toString(b));
+            }
+        }
+*/
+
+/*import java.util.Arrays;
+        class core{
+            public static void main(String[]args){
+                int []a = {10,20,30};
+                int []b = Arrays.copyOfRange(a,1,4);
+                System.out.println("Array after copying range: " + Arrays.toString(b));
+            }
+        }
+*/
+
+/*import java.util.Arrays;
+        class core{
+            public static void main(String[]args){
+                // Copying elements from one array to another
+                int []a = {10,20,30,40,50};
+                int[]b= {0,0,0,0,0};
+                System.arraycopy(a, 1, b, 1, 4);
+                System.out.println("Array after copying: " + Arrays.toString(b));
+            }
+        }*/
+
+   /* import java.util.Arrays;
+    class core{
+        public static void main(String[]args){
+            int []a = {20,30};
+            int []b = {10,20};
+            System.out.println("Are arrays equal? " + Arrays.compare(a,b));
+        }
+    }
+*/
+
+
+/*import java.util.Arrays;
+    class core{
+        public static void main(String[]args){
+            int []a = {10,20};
+            int []b = {10,20};
+            System.out.println("Are arrays equal? " + Arrays.mismatch(a,b));
+        }
+    }*/
+
+
+
+/*import java.util.Arrays;*/
+
+    /*class core{
+        public static void main(String[]args){
+            int [][]a = {{1,2}, {3,4}};
+            System.out.println("Are arrays equal? " + Arrays.deepToString(a));
+            
+        }
+    }*/
+
+
+   /* class core{
+        public static void main(String[]args){
+            int [][]a = {{1,2}, {3,4}};
+            int [][]b = {{1,2}, {3,4}};
+            System.out.println("Are arrays equal? " + Arrays.deepEquals(a,b));
+            
+        }
+    }
+    */
+
+    
+/*class core {
+    
+    public static void main(String[]args){
+        int[]a= {10,20,30,40};
+        int sum = Arrays.stream(a).sum();
+        System.out.println("Sum of elements in the array is: " + sum);
+    }
+}*/
+
+
+/*class core {
+    
+    public static void main(String[]args){
+        int[]a= {10,10,10,10};
+        int min = Arrays.stream(a).min().getAsInt();// can use max to get the maximum value in the array; u can also use average to get the average value in the array
+        System.out.println("Min of elements in the array is: " + min);
+    }
+}*/
+
+/*class core{
+    public static void main (String[]args){
+        int[]a= {10,20,30,40};
+        int [] even =  Arrays.stream(a).filter(x -> x % 20 == 0).toArray();
+        System.out.println("Count of elements in the array is: " + Arrays.toString(even));
+    }
+}*/
+
+/*class core{
+    public static void main (String[]args){
+        int[]a= {10,20,30,40};
+        int count = (int) Arrays.stream(a).filter(x -> x % 2 != 0).count();
+        System.out.println("Count of elements in the array is: " + count);
+    }
+}*/
+
+// count the frequecy of target
+
+/*import java.util.Arrays;
+class core{
+    public static void main (String[]args){
+        int[]a= {8,3,5,3,9,3};
+        int target = 3;
+        long count = Arrays.stream(a).filter(x -> x == target).count();
+        System.out.println("Count of target in the array is: " + count);
+    }
+}   */
+    /*import java.util.Arrays;
+    class core{
+        public static void main (String[]args){
+            int arr [] = {10,20,30,40,50};
+            int left = 0;
+            int right = arr.length-1;
+            while(left<right){
+                int temp = arr[left];   
+                arr[left] = arr[right];
+                arr[right] = temp;
+                left++;
+                right--;
+            }
+            System.out.println("Reversed array is: " + Arrays.toString(arr));
+        }
+    }*/
+
+    
+    //to char array
+    /*class core{
+        public static void main (String[]args){
+            String str = "Hello";
+            char[] charArray = str.toCharArray();
+            int left = 0;
+            int right = charArray.length-1;
+            while(left<right){
+                char temp = charArray[left];
+                charArray[left++] = charArray[right];
+                charArray[right--] = temp;
+                
+            }
+            System.out.println(charArray);
+        }
+    }*/
+
+       /*  import java.util.Arrays;
+        class core{
+            public static void main (String[]args){
+                int [] a = {1,1,2,2,3,4};
+                int j = 0;
+                for(int i=0;i<a.length-1;i++){
+                    if(j==0 || a[j]!=a[i-1]){
+                        a[j] = a[i];
+                        j++;
+                    }   
+            }
+
+            
+            System.out.println("Array after removing duplicates is: " + Arrays.toString(Arrays.copyOf(a,j)));
+            }               
+        }
+*/
+
+/*import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        
+        Scanner sc=new Scanner(System.in);
+        String A=sc.next();
+        String B=sc.next();
+        
+        System.out.println(A.length()+B.length());
+        
+        System.out.println(A.charAt(0)>B.charAt(0)?"Yes":"No");
+        
+        String result = A.substring(0,1).toUpperCase()+A.substring(1)+" " + B.substring(0,1).toUpperCase()+B.substring(1);
+        
+        System.out.println(result);
+        
+        
+    }
+}
+ */
+
+/*import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+
+        if (n % 2 != 0) {
+            System.out.println("Weird");
+        }
+        else if (n >= 2 && n <= 5) {
+            System.out.println("Not Weird");
+        }
+        else if (n >= 6 && n <= 20) {
+            System.out.println("Weird");
+        }
+        else {
+            System.out.println("Not Weird");
+        }
+    }
+} */
+
+/*import java.util.Scanner;
+
+public class Solution {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        int a = sc.nextInt();
+        double b = sc.nextDouble();
+
+        sc.nextLine(); 
+
+        String c = sc.nextLine();
+
+        System.out.println("String: " + c);
+        System.out.println("Double: " + b);
+        System.out.println("Int: " + a);
+    }
+}
+ */
