@@ -1,0 +1,286 @@
+/*import java.util.*;
+/*class core{
+    public static void main(String[] args) {
+        String s1 = new String ("java");
+        StringBuffer s2 = new StringBuffer("java");
+        
+        StringBuilder s3 = new StringBuilder("java");
+
+        System.out.println(s1);
+        System.out.println(s2);
+        System.out.println(s3);
+        
+    }
+}*/
+
+
+/*class core{
+    public static void main(String[] args) {
+        String s1 = String.join ("-","java","blue","green");
+
+
+        System.out.println(s1);
+       
+    }
+}
+*/
+
+/*class core{
+    public static void main(String[] args) {
+        int num = 123;
+        String str = String.valueOf(num);
+        System.out.println(str);
+
+        String s = "hi";
+        System.out.println(s.repeat(3));
+
+        System.out.println(s.toCharArray());
+
+        String s1 = " ";
+        System.out.println(s1.isBlank());
+        System.out.println(s1.isEmpty());
+
+        System.out.println(Arrays.toString(s1.split("")));
+
+
+        String s8= "hello good morning we are learning java";
+        String[] words = s8.split(" ");
+        char[] chars = s8.toCharArray();
+        System.out.println(Arrays.toString(words));
+        System.out.println(Arrays.toString(chars));
+
+        String s9 = "a1b2c3d4e5";
+        String s99 = s9.replaceAll("[0-9]", "");
+        System.out.println(s99);
+
+
+        String s10 = "BANANA";
+        String s11 = s10.replaceAll("A", "O");
+        System.out.println(s11);
+
+        String s12 = "  Java is a programming language. Java is used for developing applications.  ";
+        String s13 = s12.strip();
+        System.out.println(s13 );
+
+
+        String s14= s12.trim();
+        System.out.println(s14);
+
+
+        StringBuilder sb = new StringBuilder("Hello");
+        sb.append(" World");
+        System.out.println(sb);
+        System.out.println(sb.reverse());
+        System.out.println(sb.length());
+        System.out.println(sb.capacity());
+        System.out.println(sb.charAt(0));
+        System.out.println(sb.indexOf("o"));
+        System.out.println(sb.lastIndexOf("o"));
+        System.out.println(sb.substring(0,5));
+        System.out.println(sb.delete(0,5));
+        System.out.println(sb.insert(0,"Hello"));
+        System.out.println(sb.replace(0,5,"Hi"));
+        System.out.println(sb.toString());  
+        System.out.println(sb.equals(new StringBuilder("Hi World")));
+        System.out.println(sb.reverse().toString().equals("dlroW iH"));
+        sb.ensureCapacity(100);
+
+
+
+        String s15 = "Hello World";
+        String result = " ";
+        for(int i=s15.length()-1;i>=0;i--){
+            result += s15.charAt(i);    
+        }
+        System.out.println(result);
+
+        char[] reversedChars = s15.toCharArray();
+        int k = reversedChars.length - 1;
+        for (int i = 0; i < reversedChars.length / 2; i++) {
+            char temp = reversedChars[i];
+            reversedChars[i] = reversedChars[k];
+            reversedChars[k] = temp;
+            k--;
+        }
+        System.out.println(new String(reversedChars));
+    }
+}*/
+
+
+//import java.util.Scanner;   
+/*class core{
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the amount: ");
+        int a=sc.nextInt();
+
+        System.out.print("500 notes ------->" + a/500); 
+        a= a%500;
+        System.out.print("200 notes ------->"+a/200); 
+        a= a%200;
+        System.out.print("100 notes ------->"+a/100); 
+        a= a%100;
+        System.out.print("50 notes ------->"+a/50); 
+        a= a%50;
+        System.out.print("20 notes ------->"+a/20);
+        a= a%20;
+        System.out.print("10 notes ------->"+a/10);
+        a= a%10;
+        System.out.print("5 coins ------->"+a/5);
+        a= a%5;
+        System.out.print("2 coins ------->"+a/2);  
+        a= a%2;
+        System.out.print("1 coins ------->"+a/1); 
+        a= a%1;
+    }
+}*/
+
+/*import java.util.ArrayList;
+import java.util.Arrays;
+class core{
+    public static void main(String[] args) {
+        int target = 2;
+        ArrayList<Integer> list = new ArrayList<>();
+        list.addAll(Arrays.asList(1,2,2,2,3,5));
+        System.out.println(list.indexOf(target));
+        System.out.println(list.lastIndexOf(target));
+    }
+}*/
+
+
+// binary search in array list
+/*import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+class core{
+    public static void main(String[] args) {
+        int target = 2;
+        ArrayList<Integer> list = new ArrayList<>();
+        list.addAll(Arrays.asList(1,2,2,2,3,5));
+        int index = Collections.binarySearch(list, target);
+        System.out.println(index);
+    }
+}*/
+
+/*class core{
+    public static void main(String[] args) {
+        for(int i =0 ; i <26 ;i++){
+            System.out.print((char)(i+97) + " ");
+        }
+}
+}*/
+
+// all palindrome 
+/*class core{
+    public static void main(String[] args) {
+       for(int i = 0 ; i <= 9; i++){
+            for(int j = 0 ; j <= 9; j++){
+                System.out.println(i + "" + j + ""  + i + " ");
+            }
+
+       }
+    }
+}
+*/
+
+// 6 CORE PATTERNS 
+
+/*class core{
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1 ; i <= n ; i++){
+            for(int j = 1 ; j <= i ; j++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}*/
+
+/*class core{
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1 ; i <= n ; i++){
+            for(int j = 1 ; j <= n-i+1 ; j++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+} */
+
+/*class core{
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1 ; i <= n ; i++){
+            for(int j = 1 ; j <= n-i+1 ; j++){
+                System.out.print("  ");
+            }
+            for(int k = 1 ; k <= i ; k++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}*/
+
+/*class core{
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1 ; i <= n ; i++){
+            for(int j = 1 ; j <= i ; j++){
+                System.out.print("  ");
+            }
+            for(int k = 1 ; k <= n-i+1 ; k++){
+                System.out.print(k + " ");
+            }
+            System.out.println();
+        }
+    }
+}*/
+
+/*class core{
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1 ; i <= n ; i++){
+            for(int j = 1 ; j <= n-i+1 ; j++){
+                System.out.print("  ");
+            }
+            for(int k = 1 ; k <= i ; k++){
+                System.out.print(k + " ");
+            }
+            System.out.println();
+        }
+    }
+}*/
+
+/*class core{
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1 ; i <= n ; i++){
+            for(int j = 1 ; j <= i ; j++){
+                System.out.print("  ");
+            }
+            for(int k = 1 ; k <= n-i+1 ; k++){
+                System.out.print(k + " ");
+            }
+            System.out.println();
+        }
+    }
+}*/
+
+/*class core{
+    public static void main(String[] args) {
+        int n = 5;
+       for(int i = 1 ; i <= n ; i++){
+           for (int j= 1 ; j <= n-i+1 ; j++){
+               System.out.print("  ");
+           }
+           for(int k = 1 ; k <= i ; k++){
+               System.out.print(k + " ");
+           }
+           System.out.println();
+        }
+    }
+}*/
